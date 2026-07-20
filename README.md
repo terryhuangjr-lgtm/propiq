@@ -76,6 +76,13 @@ PropIQ consolidates everything into one platform with a 24/7 AI agent. Property 
 
 ## 📸 Screenshots
 
+![Property Dashboard](screenshots/propiq-overview.png)
+*Property management dashboard — portfolio overview with key metrics.*
+
+📹 **Demo video:** [View full walkthrough](docs/demo.mp4)
+
+> *Note: Dashboard requires authentication. Screenshots from live demo environment.*
+
 *Screenshots coming soon.*
 
 ---
